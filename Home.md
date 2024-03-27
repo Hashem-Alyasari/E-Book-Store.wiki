@@ -10,6 +10,6 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 1. We will use waterfall development approach.
 
 # Actors/ Roles
-* buyer: A person who wants to buy some books.
+* buyer: A person who wants to buy some books..
 
 # Assumptions
