@@ -1,32 +1,32 @@
 # Introduction
 Online bookstores have revolutionized the way we buy books. Gone are the days of scouring physical stores for that specific title or waiting weeks for a special order to arrive. Today, we can do this with a few clicks, we can browse millions of books, from the latest bestsellers to rare finds, and have them delivered to his doorstep in a matter of days.
 
-
-# Actors/ Roles
-* buyer: A person who wants to buy some books.
-* publisher: who publish books in the website.
-
+# Actors/Roles
+* Buyer: A person who intends to purchase books from the e-book store.
+* Publisher: Entities responsible for publishing books available on the website.
 
 # Functional Requirements
-1. The website shall display the books info.
-1. The website shall display the books writer.
-1. The user shall be able to create account.
-1. The user shall be able to place orders.
-1. The user shall be able to track his orders. 
-1. The publisher shall be able to 
 
+1. The website shall display detailed information about each book, including title, author, genre, and synopsis.
+1. The website shall display the author's information, including biography and other published works.
+1. Users shall be able to create an account to manage their purchases and preferences.
+1. Users shall have the ability to place orders for selected books.
+1. Users shall be provided with order tracking functionality to monitor the status and delivery of their orders.
+1.  Publishers shall have the capability to upload and manage their books on the platform.
 
 # Quality Attributes
-1. The system shall be 24/7 available
-1. The system be secured 
-1. The system shall be user friendly 
 
+1. The system shall maintain 24/7 availability to ensure uninterrupted access for users across different time zones.
 
-# Constrains
-1. We will use waterfall development approach.
-1. 
+1. The system shall employ robust security measures to safeguard users' personal information, payment details, and transactional data.
+1. The system shall prioritize user-friendliness through intuitive interfaces, clear navigation, and helpful prompts to enhance the overall shopping experience.
 
+# Constraints
 
+1. The project will follow the waterfall development approach, ensuring a systematic and structured approach to software development.
+1. The project development timeline will be fixed, with clearly defined phases, including requirements gathering, design, implementation, testing, deployment, and maintenance.
 # Assumptions
-1. the user shall have a device
-1. The user shall have an account
+1. Users are expected to have access to a compatible device (e.g., desktop, laptop, smartphone, tablet) with internet connectivity to browse and purchase books from the e-book store.
+1. Users are assumed to create an account on the platform to access personalized features and services offered by the e-book store.
+1. The e-book store will primarily focus on digital book sales, with options for physical copies available through partnerships with distribution channels.
+
