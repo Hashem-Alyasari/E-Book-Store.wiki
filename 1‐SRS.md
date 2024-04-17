@@ -6,7 +6,7 @@
 [Quality Attributes](#Quality Attributes)
 [Constraints](#Constraints)
 [Assumptions](#Assumptions)
-...snip...    
+   
 <a name="Introduction"/>
 <a name="Actors/Roles"/>
 <a name="Use Case"/>
