@@ -5,6 +5,9 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 * Buyer: A person who intends to purchase books from the e-book store.
 * Publisher: Entities responsible for publishing books available on the website.
 
+# Use Case 
+![Untitled Diagram drawio](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/14f679eb-285d-4a00-ae70-2b707462b0bd)
+
 # Functional Requirements
 
 1. The website shall display detailed information about each book, including title, author, genre, and synopsis.
