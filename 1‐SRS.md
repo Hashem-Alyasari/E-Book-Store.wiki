@@ -1,3 +1,11 @@
+Table of Contents 
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
 # Introduction
 Online bookstores have revolutionized the way we buy books. Gone are the days of scouring physical stores for that specific title or waiting weeks for a special order to arrive. Today, we can do this with a few clicks, we can browse millions of books, from the latest bestsellers to rare finds, and have them delivered to his doorstep in a matter of days.
 
