@@ -1,22 +1,12 @@
-##### Table of Contents  
-[Introduction](#Introduction)  
-[Actors/Roles](#Actors/Roles)  
-[Use Case](#Use Case)  
-[Functional Requirements](#Functional Requirements)
-[Quality Attributes](#Quality Attributes)
-[Constraints](#Constraints)
-[Assumptions](#Assumptions)
-   
-<a name="Introduction"/>
-<a name="Actors/Roles"/>
-<a name="Use Case"/>
-<a name="Functional Requirements"/>
-<a name="Quality Attributes"/>
-<a name="Constraints"/>
-<a name="Assumptions"/>
-
-## Headers
-
+# Table of Contents  
+1. [Introduction](#Introduction)  
+1. [Actors/Roles](#Actors/Roles)  
+1. [Use Case](#Use-Case)  
+1. [Functional Requirements](#Functional-Requirements)
+1. [Quality Attributes](#Quality-Attributes)
+1. [Constraints](#Constraints)
+1. [Assumptions](#Assumptions)
+ 
 # Introduction
 Online bookstores have revolutionized the way we buy books. Gone are the days of scouring physical stores for that specific title or waiting weeks for a special order to arrive. Today, we can do this with a few clicks, we can browse millions of books, from the latest bestsellers to rare finds, and have them delivered to his doorstep in a matter of days.
 
@@ -52,4 +42,7 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 1. Users are expected to have access to a compatible device (e.g., desktop, laptop, smartphone, tablet) with internet connectivity to browse and purchase books from the e-book store.
 1. Users are assumed to create an account on the platform to access personalized features and services offered by the e-book store.
 1. The e-book store will primarily focus on digital book sales, with options for physical copies available through partnerships with distribution channels.
+
+Missing -Context
+-Description 
 
