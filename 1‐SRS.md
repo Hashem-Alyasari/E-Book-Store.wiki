@@ -1,8 +1,9 @@
 ##### Table of Contents  
-[Headers](#Introduction)  
-[Emphasis](#Actors/Roles)  
+[Introduction](#Introduction)  
+[Actors/Roles](#Actors/Roles)  
 ...snip...    
 <a name="Introduction"/>
+<a name="Actors/Roles"/>
 ## Headers
 
 # Introduction
