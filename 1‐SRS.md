@@ -1,9 +1,20 @@
 ##### Table of Contents  
 [Introduction](#Introduction)  
 [Actors/Roles](#Actors/Roles)  
+[Use Case](#Use Case)  
+[Functional Requirements](#Functional Requirements)
+[Quality Attributes](#Quality Attributes)
+[Constraints](#Constraints)
+[Assumptions](#Assumptions)
 ...snip...    
 <a name="Introduction"/>
 <a name="Actors/Roles"/>
+<a name="Use Case"/>
+<a name="Functional Requirements"/>
+<a name="Quality Attributes"/>
+<a name="Constraints"/>
+<a name="Assumptions"/>
+
 ## Headers
 
 # Introduction
@@ -36,6 +47,7 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 
 1. The project will follow the waterfall development approach, ensuring a systematic and structured approach to software development.
 1. The project development timeline will be fixed, with clearly defined phases, including requirements gathering, design, implementation, testing, deployment, and maintenance.
+
 # Assumptions
 1. Users are expected to have access to a compatible device (e.g., desktop, laptop, smartphone, tablet) with internet connectivity to browse and purchase books from the e-book store.
 1. Users are assumed to create an account on the platform to access personalized features and services offered by the e-book store.
