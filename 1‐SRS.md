@@ -6,7 +6,6 @@
 1. [Quality Attributes](#Quality-Attributes)
 1. [Constraints](#Constraints)
 1. [Assumptions](#Assumptions)
-1. [Context](#Context)
 1. [Description](#Description)
  
 # Introduction
@@ -45,8 +44,6 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 1. Users are assumed to create an account on the platform to access personalized features and services offered by the e-book store.
 1. The e-book store will primarily focus on digital book sales, with options for physical copies available through partnerships with distribution channels.
 
-# Context
-In today's world, online bookstores are essential for readers who want easy access to a wide range of books. With the rise of e-books, people expect platforms that make browsing and buying books online effortless. Our project aims to meet this need by creating a user-friendly E-Book store where readers can find and buy their favorite titles, and publishers can showcase their work to a global audience.
 
 # Description 
 Our project is creating an E-Book store, an online hub where readers can easily find and buy digital books, and authors/publishers can showcase their work. Users can access detailed book info, create accounts to manage purchases, and track orders. Authors/publishers have a dedicated space to upload and promote their books. We prioritize security and reliability, ensuring a seamless shopping experience 24/7. While our focus is on digital books, we're exploring options for physical copies too. Our mission is to simplify book buying for readers and empower authors to reach a wider audience.
