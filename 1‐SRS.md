@@ -1,7 +1,7 @@
 # Table of Contents  
 1. [Introduction](#Introduction)  
 1. [Actors/Roles](#Actors/Roles)  
-1. [Context Diagram](#Context Diagram)
+1. [Context Diagram](#Context-Diagram)
 1. [Use Case](#Use-Case)  
 1. [Functional Requirements](#Functional-Requirements)
 1. [Quality Attributes](#Quality-Attributes)
