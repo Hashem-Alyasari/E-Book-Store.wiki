@@ -1,7 +1,29 @@
 # Table of contents
-1. [Data Design](#ERD)
-2. [UI Design](#UI-Design)
-# ERD
+* [Introduction](#)
+* [System Architecture](#System-Architecture)
+* [Data Design](#ERD)
+* [UI Design](#Data-Design)
+# Introduction
+## Purpose
+This Documentation serves as a blueprint for developing the online bookstore system, outlining its functionalities, target users, and overall purpose. It will guide the development process and ensure the final system meets the specified requirements.
+## Scope
+This Online Book Store provides easy way to buy new books for the user, and upload books for publishers
+# System Architecture
+
+## Class Diagram
+![WhatsApp Image 2024-05-20 at 23 35 49](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/c78a05b5-b722-46c6-94d2-a635aec9d4c7)
+
+
+## Sequence Diagram
+![WhatsApp Image 2024-05-20 at 23 35 50 (1)](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/556a419d-7043-4632-9ff6-64015a4067a8)
+
+
+## Component Diagram
+![WhatsApp Image 2024-05-20 at 23 37 17](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/7da3862f-39ef-4354-b4b9-edc2c3705933)
+
+
+# Data Design
+## ERD
 ![image](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/309eaf57-72ae-4725-b66e-90091a63b9bf)
 # Data Design
 ## Mockups 
