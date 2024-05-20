@@ -1,8 +1,21 @@
-# Table of contents
-* [Introduction](#)
-* [System Architecture](#System-Architecture)
-* [Data Design](#ERD)
-* [UI Design](#Data-Design)
+# Table of Content
+1. [Introduction](#introduction)
+   - [Purpose](#purpose)
+   - [Scope](#scope)
+2. [System Architecture](#system-architecture)
+   - [Overview](#overview)
+   - [Component Diagram](#component-diagram)
+   - [Components](#components)
+   - [Class Diagram](#class-diagram)
+   - [Interactions](#interactions)
+     - [Sequence Diagram](#sequence-diagram)
+3. [Design Principles](#design-principles)
+4. [Data Design](#data-design)
+   - [ERD Diagram](#erd-diagram)
+5. [User Interface Design](#user-interface-design)
+   - [Wireframes](#wireframes)
+   - [Mockups](#mockups)
+   - [Prototype Link](#prototype-link)
 # Introduction
 
 ## Purpose
