@@ -6,6 +6,7 @@
   - [Home Page](#home-page)
   - [Books Page](#books-page)
 - [Features and Functionality](#features-and-functionality)
+  - [How to Log In](#how-to-log-in)
   - [How to Buy a Book](#how-to-buy-a-book)
 - [Troubleshooting and FAQs](#troubleshooting-and-faqs)
 - [Tips and Best Practices](#tips-and-best-practices)
@@ -21,18 +22,44 @@ Welcome to the E-Book Store User Guide. This guide is designed to help you navig
 Our user interface is crafted for simplicity and ease of use. The top navigation bar offers quick access to various sections, while the main area displays book listings for easy browsing.
 
 ### Home Page
-- The homepage features a search bar, category links, and highlights of featured books.
+The homepage features a search bar, category links, and highlights of featured books. Here is a snapshot of the home page:
+![Home Page](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/9999a9ad-d855-408d-8c56-f956c6fe0d17)
+
+- **Search Bar**: Quickly search for books by title, author, or keywords.
+- **Category Links**: Browse books by various categories such as Suspense, Thriller, Romance, etc.
+- **Featured Books**: View a selection of highlighted books, new arrivals, and top collections.
 
 ### Books Page
-- The books page displays a list of available books, with options to filter by genre, author, and more.
+The books page displays a list of available books, with options to filter by genre, author, and more. Here is a snapshot of the books page:
+![Books Page](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/b59a401b-09f9-4eb3-9d8c-39214b4e75e6)
+
+- **New Arrivals**: Discover the latest books added to the store.
+- **Latest Collections**: Explore curated collections of books.
+- **Book Details**: Click on any book to view detailed information, including price, author, and description.
 
 ## Features and Functionality
+
+### How to Log In
+1. Open the E-Book Store website.
+2. Click the "Log In" button located at the top right corner of the homepage.
+3. Enter your registered email and password.
+4. Click the "Log In" button to access your account dashboard.
+
+   ![Log In Page](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/59c5b226-bbc7-47c9-a1b1-8151f44adfd9)
+
 
 ### How to Buy a Book
 1. Browse the catalog or use the search function to find a book.
 2. Click "Add to Cart" on the book’s detail page.
+   
+   ![Add to Cart](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/e3db7e59-8891-4df9-b9d1-2a0d940ef2cc)
+
+
 3. Review your cart and proceed to checkout.
 4. Enter your payment details and confirm the purchase.
+   
+   ![Checkout Page]
+![image](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287003/afd079ba-1ffc-4744-9369-b9b7c9f7b1bc)
 
 ## Troubleshooting and FAQs
 
