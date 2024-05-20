@@ -3,6 +3,7 @@
 1. [Actors/Roles](#Actors/Roles)  
 1. [Context Diagram](#Context-Diagram)
 1. [Use Case](#Use-Case)  
+1. [Use-Case Specification](#Use-Case-Specification)  
 1. [Functional Requirements](#Functional-Requirements)
 1. [Quality Attributes](#Quality-Attributes)
 1. [Constraints](#Constraints)
@@ -24,6 +25,82 @@ Online bookstores have revolutionized the way we buy books. Gone are the days of
 # Use Case 
 
 ![Untitled Diagram drawio](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/14f679eb-285d-4a00-ae70-2b707462b0bd)
+
+
+# Use Case Specification
+
+## Create Account
+
+| ID                | 1                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The user can create a new account on the website. |
+| **Primary Actors** | User                                       |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | None                                       |
+| **Main Flow**      | 1. The use case starts when the user clicks on "Create account".<br>2. The user enters their details (e.g., name, email, password).<br>3. The system validates the input details.<br>4. The system creates a new account for the user.<br>5. The system sends a confirmation email to the user. |
+| **Postconditions** | 1. The user receives a confirmation email.<br>2. The user account is created and stored in the system. |
+| **Alternative flows** | 1. If the email is already in use, the system notifies the user and prompts for a different email. |
+
+## Login
+
+| ID                | 2                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The user can log into their account.    |
+| **Primary Actors** | User                                       |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | The user must have an existing account.    |
+| **Main Flow**      | 1. The use case starts when the user clicks on "Login".<br>2. The user enters their email and password.<br>3. The system validates the email and password.<br>4. If valid, the user is logged into their account. |
+| **Postconditions** | 1. The user is logged into the system.     |
+| **Alternative flows** | 1. If the email or password is incorrect, the system notifies the user. |
+
+## Search for a Book
+
+| ID                | 3                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The user can search for books in the system. |
+| **Primary Actors** | User                                       |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | None                                       |
+| **Main Flow**      | 1. The use case starts when the user enters a search query.<br>2. The system searches for books matching the query.<br>3. The system displays the search results to the user. |
+| **Postconditions** | 1. The user sees a list of books matching their search query. |
+| **Alternative flows** | 1. If no books are found, the system notifies the user. |
+
+##  Order a Book
+
+| ID                | 4                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The user can order a book.              |
+| **Primary Actors** | User                                       |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | The user must be logged in.                |
+| **Main Flow**      | 1. The use case starts when the user selects a book to order.<br>2. The book is added to the cart.<br>3. The user proceeds to checkout.<br>4. The user confirms the order and makes payment.<br>5. The system processes the payment and confirms the order. |
+| **Postconditions** | 1. The user receives an order confirmation.<br>2. The order is recorded in the system. |
+| **Alternative flows** | 1. If payment fails, the system notifies the user. |
+
+##  Checkout
+
+| ID                | 5                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The user can checkout their cart.       |
+| **Primary Actors** | User                                       |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | The user must be logged in and have items in their cart. |
+| **Main Flow**      | 1. The use case starts when the user proceeds to checkout.<br>2. The user reviews their order.<br>3. The user provides payment information.<br>4. The system processes the payment.<br>5. The system confirms the order and generates a receipt. |
+| **Postconditions** | 1. The user receives an order confirmation and receipt.<br>2. The order is processed and prepared for shipment. |
+| **Alternative flows** | 1. If payment fails, the system notifies the user. |
+
+## Upload a Book
+
+| ID                | 6                                           |
+|-------------------|---------------------------------------------|
+| **Brief description** | The publisher can upload a book to the system. |
+| **Primary Actors** | Publisher                                  |
+| **Secondary Actor** | None                                      |
+| **Preconditions**  | The publisher must be logged in.           |
+| **Main Flow**      | 1. The use case starts when the publisher clicks on "Upload a book".<br>2. The publisher enters book details and uploads the book file.<br>3. The system validates the book details and file.<br>4. The system saves the book in the system. |
+| **Postconditions** | 1. The book is available in the system for users to find and order. |
+| **Alternative flows** | 1. If the book details or file are invalid, the system notifies the publisher. |
+
 
 # Functional Requirements
 
