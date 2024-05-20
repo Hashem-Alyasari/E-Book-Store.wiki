@@ -53,3 +53,10 @@
 
 ### Cart Page
 ![Wireframes-images-5](https://github.com/Hashem-Alyasari/E-Book-Store/assets/163287106/50fc4a89-abb5-4aef-a1a4-4a3bc72c996c)
+
+
+## Prototype
+[Prototype Link](https://www.figma.com/design/5PE9s5Fak6D0ZfW6PNgo3g/Untitled?node-id=0-1)
+## Full Design (Mockups & Wireframes & Prototypes)
+[Link for full design](https://www.figma.com/design/5PE9s5Fak6D0ZfW6PNgo3g/Untitled?node-id=0%3A1&t=OSMAoKj61IqeRdQi-1)
+
