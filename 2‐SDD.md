@@ -11,7 +11,7 @@
      - [Sequence Diagram](#sequence-diagram)
 3. [Design Principles](#design-principles)
 4. [Data Design](#data-design)
-   - [ERD Diagram](#erd-diagram)
+   - [ERD](#erd)
 5. [User Interface Design](#user-interface-design)
    - [Wireframes](#wireframes)
    - [Mockups](#mockups)
