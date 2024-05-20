@@ -4,10 +4,42 @@
 * [Data Design](#ERD)
 * [UI Design](#Data-Design)
 # Introduction
+
 ## Purpose
-This Documentation serves as a blueprint for developing the online bookstore system, outlining its functionalities, target users, and overall purpose. It will guide the development process and ensure the final system meets the specified requirements.
+The purpose of this document is to provide a detailed architectural and design blueprint for the E-Book Store application. This document outlines the core functionalities, system components, and interactions necessary to build a comprehensive digital platform for purchasing and managing e-books. It aims to translate the project's requirements into a structured design that will guide the development process, ensuring that the final product meets the users' needs efficiently and effectively.
+
 ## Scope
-This Online Book Store provides easy way to buy new books for the user, and upload books for publishers
+The scope of the E-Book Store project encompasses the following:
+
+1. **User Management**: 
+   - Registration and authentication of users.
+   - Profile management including password recovery and updates.
+
+2. **E-Book Catalog**:
+   - Search and browse functionality for users to discover e-books by title, author, or category.
+   - Detailed view of e-book information including descriptions, ratings, and reviews.
+
+3. **Shopping Cart and Order Management**:
+   - Add and remove books from the shopping cart.
+   - Checkout process including order summary and confirmation.
+   - Integration with payment gateways for secure transactions.
+
+4. **Publisher Interface**:
+   - Registration and authentication of publishers.
+   - Functionality for publishers to upload and manage their e-books.
+   - Tracking sales and revenue reports for publishers.
+
+5. **User Library**:
+   - Access to purchased e-books.
+   - Management of personal digital library including reading progress and notes.
+
+6. **Administrative Tools**:
+   - Backend management tools for maintaining the e-book catalog.
+   - User and publisher management by the system administrators.
+   - Monitoring and reporting tools for system health and performance.
+
+The system will be designed to support scalability, security, and ease of use, ensuring a seamless experience for both end-users and publishers.
+
 # System Architecture
 
 ## Class Diagram
